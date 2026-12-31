@@ -47,7 +47,7 @@ int main(void)
 
 	while (1)
 	{
-		if(!(GPIOC_IDR & (1U << 0)))
+		if (GPIOC_IDR & (1U << 0))
 		{
 			GPIOC_ODR |= (1U << 1);
 			delay_ms(100);
